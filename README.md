@@ -11,6 +11,20 @@
 `npm run build`
 `astro build`
 
+## Math in writing posts
+
+Write paragraphs that contain equations in Markdown. Use `$x^2$` for inline math. For a block equation, put each `$$` delimiter on its own line and leave a blank line around the block.
+
+```markdown
+The area of a circle is $\pi r^2$.
+
+$$
+A = \pi r^2
+$$
+```
+
+Use `\$` for a literal dollar sign in Markdown.
+
 ## Photography gallery order and layout
 
 The gallery loads the `photography-front` Cloudinary folder in ascending `display_name` order. To control the sequence, change each asset's Display name in Cloudinary; numeric prefixes such as `01-`, `02-`, and `03-` make an explicit order easy to maintain.

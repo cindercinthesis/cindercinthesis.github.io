@@ -1,4 +1,5 @@
 ---
+import "katex/dist/katex.min.css";
 import Layout from "../../layouts/Layout.astro";
 import Header from "../../components/Header.astro";
 import { getCollection } from "astro:content";
@@ -143,13 +144,13 @@ const formatMonthYear = (date: Date) =>
       linear-gradient(120deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0));
     background-attachment: fixed;
     color: var(--ink);
-    font-family: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
     letter-spacing: 0.01em;
   }
 
   .writing-shell {
     padding: 2.5rem 0 4.5rem;
     position: relative;
+    font-family: Georgia, serif;
   }
 
   .header-shell {
@@ -367,6 +368,7 @@ const formatMonthYear = (date: Date) =>
   }
 
   .map-post-title {
+    font-family: Georgia, serif;
     font-weight: 500;
   }
 
@@ -449,7 +451,6 @@ const formatMonthYear = (date: Date) =>
 
   .post-content {
     margin-top: 2.5rem;
-    font-family: "Neue Haas Grotesk", "Helvetica Neue", Arial, sans-serif;
     font-size: 1.05rem;
     line-height: 1.8;
     color: var(--ink-soft);
@@ -457,7 +458,6 @@ const formatMonthYear = (date: Date) =>
 
   .post-content :global(h2),
   .post-content :global(h3) {
-    font-family: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
     color: var(--ink);
     margin-top: 2.4rem;
     margin-bottom: 0.8rem;
@@ -487,6 +487,16 @@ const formatMonthYear = (date: Date) =>
   .post-content :global(ul),
   .post-content :global(ol) {
     padding-left: 1.4rem;
+  }
+
+  .post-content :global(.katex-display) {
+    overflow-x: auto;
+    padding-block: 0.25em;
+  }
+
+  .post-content :global(.katex-display > .katex) {
+    width: max-content;
+    min-width: 100%;
   }
 
   @media (max-width: 900px) {
